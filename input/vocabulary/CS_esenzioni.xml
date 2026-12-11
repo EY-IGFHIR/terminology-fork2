@@ -10,7 +10,7 @@
     <status value="active"/>
     <experimental value="false"/>
     <caseSensitive value="false"/>
-    <description value="Ministero della Salute - Elenco Esenzioni. Il CodeSystem raccoglie i codici di esenzione definiti dalla normativa nazionale vigente e dalle relative fonti istituzionali del Ministero della Salute, inclusi i codici relativi a malattie rare, malattie croniche e invalidanti, invalidità, gravidanza, reddito, diagnosi precoce e altre condizioni di esenzione. **Source: https://www.dati.salute.gov.it/it/dataset/esenzioni/**"/>
+    <description value="Ministero della Salute - Elenco Esenzioni. Il CodeSystem raccoglie i codici di esenzione definiti dalla normativa nazionale vigente e dalle relative fonti istituzionali del Ministero della Salute, inclusi i codici relativi a malattie rare, malattie croniche e invalidanti, invalidità, gravidanza, reddito, diagnosi precoce e altre condizioni di esenzione. **Source: https://www.salute.gov.it/new/it/tema/esenzioni-dal-ticket/**"/>
     <content value="fragment"/>
     <language value="it-IT"/>
     <concept>

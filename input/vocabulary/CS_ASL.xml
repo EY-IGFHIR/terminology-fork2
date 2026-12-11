@@ -311,7 +311,7 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="015149"/>
+            <valueString value="108033"/>
         </property>
         <property>
             <code value="provincia"/>
@@ -384,7 +384,7 @@
     </concept>
     <concept>
         <code value="041201"/>
-        <display value="AZIENDA SANITARIA DELLA P.A. DI BOLZANO"/>
+        <display value="AZIENDA SANITARIA DELL'ALTO ADIGE"/>
         <property>
             <code value="regione"/>
             <valueString value="041"/>
@@ -400,7 +400,7 @@
     </concept>
     <concept>
         <code value="042101"/>
-        <display value="TRENTO"/>
+        <display value="AZ. SANIT. UNIVERS. INTEGR. DEL TRENTINO"/>
         <property>
             <code value="regione"/>
             <valueString value="042"/>
@@ -607,40 +607,8 @@
         </property>
     </concept>
     <concept>
-        <code value="070101"/>
-        <display value="IMPERIESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="008055"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="008"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070102"/>
-        <display value="SAVONESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="009056"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="009"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070103"/>
-        <display value="GENOVESE"/>
+        <code value="070201"/>
+        <display value="ATSL"/>
         <property>
             <code value="regione"/>
             <valueString value="070"/>
@@ -652,38 +620,6 @@
         <property>
             <code value="provincia"/>
             <valueString value="010"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070104"/>
-        <display value="CHIAVARESE"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="010015"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="010"/>
-        </property>
-    </concept>
-    <concept>
-        <code value="070105"/>
-        <display value="SPEZZINO"/>
-        <property>
-            <code value="regione"/>
-            <valueString value="070"/>
-        </property>
-        <property>
-            <code value="comune"/>
-            <valueString value="011015"/>
-        </property>
-        <property>
-            <code value="provincia"/>
-            <valueString value="011"/>
         </property>
     </concept>
     <concept>
@@ -951,7 +887,7 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="044019"/>
+            <valueString value="109006"/>
         </property>
         <property>
             <code value="provincia"/>
@@ -1136,7 +1072,7 @@
     </concept>
     <concept>
         <code value="130201"/>
-        <display value="AVEZZANO-SULMONA-L'AQUILA"/>
+        <display value="ASL AVEZZANO-SULMONA-L'AQUILA"/>
         <property>
             <code value="regione"/>
             <valueString value="130"/>
@@ -1152,7 +1088,7 @@
     </concept>
     <concept>
         <code value="130202"/>
-        <display value="LANCIANO-VASTO-CHIETI"/>
+        <display value="ASL LANCIANO-VASTO-CHIETI"/>
         <property>
             <code value="regione"/>
             <valueString value="130"/>
@@ -1168,7 +1104,7 @@
     </concept>
     <concept>
         <code value="130203"/>
-        <display value="PESCARA"/>
+        <display value="ASL PESCARA"/>
         <property>
             <code value="regione"/>
             <valueString value="130"/>
@@ -1184,7 +1120,7 @@
     </concept>
     <concept>
         <code value="130204"/>
-        <display value="TERAMO"/>
+        <display value="ASL TERAMO"/>
         <property>
             <code value="regione"/>
             <valueString value="130"/>
@@ -1367,7 +1303,7 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="072005"/>
+            <valueString value="110001"/>
         </property>
         <property>
             <code value="provincia"/>
@@ -1687,11 +1623,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="090064"/>
+            <valueString value="112050"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="090"/>
+            <valueString value="112"/>
         </property>
     </concept>
     <concept>
@@ -1703,11 +1639,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="090047"/>
+            <valueString value="113017"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="090"/>
+            <valueString value="113"/>
         </property>
     </concept>
     <concept>
@@ -1719,11 +1655,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="091051"/>
+            <valueString value="114027"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="091"/>
+            <valueString value="114"/>
         </property>
     </concept>
     <concept>
@@ -1735,11 +1671,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="091037"/>
+            <valueString value="116010"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="091"/>
+            <valueString value="116"/>
         </property>
     </concept>
     <concept>
@@ -1751,11 +1687,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="095038"/>
+            <valueString value="115045"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="095"/>
+            <valueString value="115"/>
         </property>
     </concept>
     <concept>
@@ -1767,11 +1703,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092057"/>
+            <valueString value="117015"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="111"/>
+            <valueString value="117"/>
         </property>
     </concept>
     <concept>
@@ -1783,13 +1719,13 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092012"/>
+            <valueString value="119003"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="111"/>
+            <valueString value="119"/>
         </property>
-    </concept>  
+    </concept>
     <concept>          
         <code value="200308"/>
         <display value="ASL N. 8 DI CAGLIARI"/>
@@ -1799,11 +1735,11 @@
         </property>
         <property>
             <code value="comune"/>
-            <valueString value="092009"/>
+            <valueString value="118006"/>
         </property>
         <property>
             <code value="provincia"/>
-            <valueString value="092"/>
+            <valueString value="118"/>
         </property>
     </concept>    
 </CodeSystem>

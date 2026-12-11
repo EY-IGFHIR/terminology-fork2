@@ -295,7 +295,7 @@
       </tr>
       <tr>
         <td style="column-width:30%">
-          <a href="CodeSystem-cs-loinc-it.html" title="CodeSystem/cs-loinc-it">CsLoincIT</a>
+          <a href="CodeSystem-cs-loinc-it.html" title="CodeSystem/cs-loinc-it">Loinc IT</a>
         </td>
         <td>
           <p>Codici del LOINC italiano.</p>
@@ -303,10 +303,42 @@
       </tr>
       <tr>
         <td style="column-width:30%">
-          <a href="CodeSystem-mds-esenzioni.html" title="CodeSystem/mds-esenzioni">CsEsenzioni</a>
+          <a href="CodeSystem-mds-esenzioni.html" title="CodeSystem/mds-esenzioni">Esenzioni</a>
         </td>
         <td>
           <p>Codici di esenzione dal ticket</p>
+        </td>
+      </tr>
+       <tr>
+        <td style="column-width:30%">
+          <a href="CodeSystem-cs-DCM.html" title="CodeSystem/cs-DCM">DICOM Controlled Terminology</a>
+        </td>
+        <td>
+          <p>Terminologia standard DICOM (Digital Imaging and Communications in Medicine) utilizzata per la codifica e la rappresentazione di concetti relativi alla diagnostica per immagini, ai segnali fisiologici, alle procedure mediche e alle apparecchiature diagnostiche.</p>
+        </td>
+      </tr>
+       <tr>
+        <td style="column-width:30%">
+          <a href="CodeSystem-cs-smoking-status.html" title="CodeSystem/cs-smoking-status">Smoking Status</a>
+        </td>
+        <td>
+          <p>CodeSystem relativo allo stato di fumatore.</p>
+        </td>
+      </tr>
+       <tr>
+        <td style="column-width:30%">
+          <a href="CodeSystem-cs-drugusestatus.html" title="CodeSystem/cs-drugusestatus">Drug Use Status</a>
+        </td>
+        <td>
+          <p>Sistema di codifica utilizzato per rappresentare l'esito dell'accertamento relativo all'assunzione di sostanze farmacologiche o stupefacenti da parte di un soggetto.</p>
+        </td>
+      </tr>
+        <tr>
+        <td style="column-width:30%">
+          <a href="CodeSystem-cs-uomeasure.html" title="CodeSystem/cs-uomeasure">Units Of Measure - Case Sensitive</a>
+        </td>
+        <td>
+          <p>Sistema di codifica UCUM utilizzato per rappresentare in modo standardizzato le unità di misura impiegate nelle osservazioni cliniche, nei risultati di laboratorio e nelle misurazioni scientifiche.</p>
         </td>
       </tr>
   </tbody>

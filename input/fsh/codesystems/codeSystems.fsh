@@ -4228,3 +4228,41 @@ Description: "Nessuna allergia oppure agente non noto"
 * #no-known-medication-allergies "No known medication allergies"
 * #no-known-environmental-allergies "No known environmental allergies"
 * #no-known-food-allergies "No known food allergies"
+
+//----------------------------------------------------
+CodeSystem: CSSmokingStatus
+Id: cs-smoking-status
+Title: "Smoking Status"
+Description: "Sistema di codifica utilizzato per rappresentare lo stato di fumatore di un soggetto, distinguendo tra fumatori attuali, ex fumatori e soggetti che non hanno mai fumato. Consente inoltre di specificare la frequenza e l'intensità del consumo di tabacco, nonché le condizioni in cui lo stato di fumatore risulta sconosciuto o non determinato."
+* ^experimental = false
+* ^status = #active
+* ^content = #complete
+* ^caseSensitive = true
+* ^identifier.system = "urn:ietf:rfc:3986"
+* ^identifier.value = "urn:oid:1.3.6.1.4.1.12009.10.1.1356"
+
+* #LA15920-4 "Former smoker"
+* #LA18976-3 "Current every day smoker"
+* #LA18977-1 "Current some day smoker"
+* #LA18978-9 "Never smoker"
+* #LA18979-7 "Smoker, current status unknown"
+* #LA18980-5 "Unknown if ever smoked"
+* #LA18981-3 "Heavy tobacco smoker"
+* #LA18982-1 "Light tobacco smoker"
+
+//----------------------------------------------------
+CodeSystem: CSDrugUseStatus
+Id: cs-drugusestatus
+Title: "Drug Use Status"
+Description: "Sistema di codifica utilizzato per rappresentare l'esito dell'accertamento relativo all'assunzione di sostanze farmacologiche o stupefacenti da parte di un soggetto."
+* ^experimental = false
+* ^status = #active
+* ^content = #complete
+* ^caseSensitive = true
+* ^identifier.system = "urn:ietf:rfc:3986"
+* ^identifier.value = "urn:oid:1.3.6.1.4.1.12009.10.1.1694"
+
+* #LA20146-9 "No (not tested)"
+* #LA20147-7 "No (confirmed by test)"
+* #LA20150-1 "Yes (confirmed by test [prescription drugs])"
+* #LA20151-9 "Yes (confirmed by test [illegal use drug])"
